@@ -14,6 +14,7 @@ Attention, rien n'implique que tous les développements listés ici seront réal
 ### Gameplay
 
 * Amélioration des collisions avec les tuiles non pleines (ex: rebords) **[MEDIUM]**
+* Amélioration du système de déplacements (décoréler le joueur et les contrôles, éviter le couplage de code) **[MEDIUM]**
 
 ### Graphismes
 
