@@ -13,22 +13,29 @@ Attention, rien n'implique que tous les développements listés ici seront réal
 
 ### Gameplay
 
-* Amélioration des collisions avec les tuiles non pleines (ex: rebords) **[MEDIUM]**
+* Amélioration de l'intelligence artificielle **[MEDIUM]**
+* Amélioration des collisions avec les tuiles non pleines (ex: rebords) **[LOW]**
+* Amélioration de l'environnement (zones d'apparition de Pokémon, meutes, ...) **[LOW]**
 * _Amélioration du système de déplacements (décoréler le joueur et les contrôles, éviter le couplage de code)_ **[MEDIUM]**
 
 ### Graphismes
 
 * Travail graphique de certaines tuiles **[MEDIUM]**
+* Refonte du système de fenêtres **[MEDIUM]**
+* GLSL shaders **[LOW]**
 
 ### Scripts
 
-* _Création un script de comportement pour les dresseurs_ **[HIGH]**
 * Création d'un script de combats **[HIGH]**
+* Ajout de scripts de sorts (avant lancement, lors de l'application, après application) **[LOW]**
+* _Création un script de comportement pour les dresseurs_ **[HIGH]**
 
 ### Ajout de contenu
 
 * Ajout de Pokémon **[MEDIUM]**
+* Ajout de types de sorts (création de différents déplacements (sinusoïde, exponentielle, logarithmique, parabolique, etc...) de sorts, sorts de zone, sorts de corps à corps) **[MEDIUM]**
 
 ### Technique
 
 * Mise en place de tests unitaires **[HIGH]**
+* Portage Android **[LOW]**
