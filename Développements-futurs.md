@@ -28,6 +28,7 @@ Attention, rien n'implique que tous les développements listés ici seront réal
 
 * Création d'un script de combats **[HIGH]**
 * Ajout de scripts de sorts (avant lancement, lors de l'application, après application) **[LOW]**
+* _Création des scripts de chipset_ **[HIGH]**
 * _Création un script de comportement pour les dresseurs_ **[HIGH]**
 
 ### Ajout de contenu
