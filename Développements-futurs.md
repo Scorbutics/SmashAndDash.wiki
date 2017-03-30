@@ -9,7 +9,7 @@ Attention, rien n'implique que tous les développements listés ici seront réal
 ### Audio
 
 * Effets sonores **[HIGH]**
-* Intégration musique **[HIGH]**
+* _**Intégration musique**_ **[HIGH]**
 
 ### Gameplay
 
@@ -40,3 +40,4 @@ Attention, rien n'implique que tous les développements listés ici seront réal
 
 * Mise en place de tests unitaires **[HIGH]**
 * Portage Android **[LOW]**
+* _**Séparation Jeu et Moteur**_ **[MEDIUM]**
