@@ -1,7 +1,7 @@
 # Prochains développements
 Cette page recense les développements prévus dans un futur plus ou moins proche.
 Elle se découpe par domaines (Gameplay pur, graphismes, audio, scripts, ...).
-Au fur et à mesure de l'avancement et de l'implémentation de ces fonctionnalités, la page sera mise à jour pour indiquer ce qui a été réalisé (les tâches réalisées sont marquées en _italique_). Une priorité entre crochets ([]) est affectée aux tâches.
+Au fur et à mesure de l'avancement et de l'implémentation de ces fonctionnalités, la page sera mise à jour pour indiquer ce qui a été réalisé (les tâches réalisées sont marquées en _**italique gras**_). Une priorité entre crochets ([]) est affectée aux tâches.
 Il n'y a actuellement pas de versioning mais probablement bientôt.
 Attention, rien n'implique que tous les développements listés ici seront réalisés.
 ***
@@ -16,20 +16,20 @@ Attention, rien n'implique que tous les développements listés ici seront réal
 * Amélioration de l'intelligence artificielle **[MEDIUM]**
 * Amélioration des collisions avec les tuiles non pleines (ex: rebords) **[LOW]**
 * Amélioration de l'environnement (zones d'apparition de Pokémon, meutes, ...) **[LOW]**
-* _Amélioration du système de déplacements (décoréler le joueur et les contrôles, éviter le couplage de code)_ **[MEDIUM]**
+* _**Amélioration du système de déplacements (décoréler le joueur et les contrôles, éviter le couplage de code)**_ **[MEDIUM]**
 
 ### Graphismes
 
 * Travail graphique de certaines tuiles **[MEDIUM]**
-* Refonte du système de fenêtres **[MEDIUM]**
 * GLSL shaders **[LOW]**
+* _**Refonte du système de fenêtres**_ **[MEDIUM]**
 
 ### Scripts
 
 * Création d'un script de combats **[HIGH]**
 * Ajout de scripts de sorts (avant lancement, lors de l'application, après application) **[LOW]**
-* _Création des scripts de chipset_ **[HIGH]**
-* _Création un script de comportement pour les dresseurs_ **[HIGH]**
+* _**Création des scripts de chipset**_ **[HIGH]**
+* _**Création un script de comportement pour les dresseurs**_ **[HIGH]**
 
 ### Ajout de contenu
 
